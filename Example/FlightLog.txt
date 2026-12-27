@@ -1,0 +1,13 @@
+Turn 0 | PK301 requested Landing | fuel 60%
+Turn 0 | EK205 requested Takeoff | fuel -
+Turn 0 | QR402 requested Landing | fuel 15%
+Turn 0 | PA105 requested Takeoff | fuel -
+Turn 0 | PA105 declared an emergency
+Turn 1 | PA105 assigned runway 1
+Turn 1 | QR402 assigned runway 2
+Turn 2 | PA105 departed
+Turn 2 | PK301 assigned runway 1
+Turn 3 | QR402 landed
+Turn 3 | EK205 assigned runway 2
+Turn 4 | PK301 landed
+Turn 4 | EK205 departed

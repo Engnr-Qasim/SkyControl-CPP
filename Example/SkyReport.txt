@@ -1,0 +1,15 @@
+SKYCONTROL | Fictional classroom simulation
+
+=============================================================
+ SKYCONTROL    /    TURN 4    /    ACTIVE 0/4
+=============================================================
+ Runway 1   OPEN
+ Runway 2   OPEN
+
+ WAITING IN PRIORITY ORDER
+ Flight      Operation    Fuel       Wait     Status
+ (queue empty)
+
+ Landed 2   Departed 2   Diverted 0   Avg wait 0.75
+-------------------------------------------------------------
+Average wait in turns for completed flights only.
